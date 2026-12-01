@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minecraft client UI kit &mdash; 10 ranked sets</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d1016;color:#e9edf5;
+  font-family:ui-monospace,Menlo,Consolas,monospace;padding:40px 20px}
+header.top{max-width:1100px;margin:0 auto 32px}
+h1{margin:0 0 8px;font-size:clamp(24px,4vw,40px);letter-spacing:.06em}
+header.top p{margin:0;opacity:.6;font-size:13px;line-height:1.7}
+.grid{max-width:1100px;margin:0 auto;display:grid;gap:14px;
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{position:relative;padding:18px;border-radius:14px;background:#141924;
+  border:1px solid rgba(255,255,255,.08)}
+.card:nth-child(-n+3){border-color:#7aa2ff55;box-shadow:0 0 30px -16px #7aa2ff}
+.rank{position:absolute;right:14px;top:12px;font-size:26px;font-weight:800;opacity:.18}
+h3{margin:0 0 6px;font-size:15px;letter-spacing:.08em}
+.card p{margin:0 0 14px;font-size:12px;line-height:1.65;opacity:.68}
+.links{display:flex;gap:6px;flex-wrap:wrap}
+.links a{font-size:11px;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;
+  color:#e9edf5;padding:7px 10px;border-radius:7px;border:1px solid rgba(255,255,255,.14)}
+.links a:hover{border-color:#7aa2ff;background:rgba(122,162,255,.12)}
+footer{max-width:1100px;margin:30px auto 0;font-size:11px;opacity:.45;line-height:1.7}
+</style></head>
+<body>
+<header class="top">
+  <h1>Minecraft client UI kit</h1>
+  <p>Ten HUD + GUI + main-menu sets, ranked 01 (best) to 10 (worst).
+  Every set has three pages and runs offline: open any HTML file directly.</p>
+</header>
+<div class="grid">
+<article class="card">
+  <div class="rank">01</div>
+  <h3>Obsidian Glass</h3>
+  <p>Frosted dark glass, animated panorama, full HUD and a complete inventory with crafting, armour and live tooltips.</p>
+  <div class="links"><a href="01-obsidian-glass/index.html">Main menu</a><a href="01-obsidian-glass/hud.html">HUD</a><a href="01-obsidian-glass/gui.html">Inventory</a></div>
+</article>
+<article class="card">
+  <div class="rank">02</div>
+  <h3>Redstone Neon</h3>
+  <p>High-contrast neon take: glowing redstone accents, scanline panorama, same complete HUD and GUI coverage.</p>
+  <div class="links"><a href="02-redstone-neon/index.html">Main menu</a><a href="02-redstone-neon/hud.html">HUD</a><a href="02-redstone-neon/gui.html">Inventory</a></div>
+</article>
+<article class="card">
+  <div class="rank">03</div>
+  <h3>Nether Ember</h3>
+  <p>Warm basalt and ember palette with soft bloom. Slightly busier than the top two, still fully featured.</p>
+  <div class="links"><a href="03-nether-ember/index.html">Main menu</a><a href="03-nether-ember/hud.html">HUD</a><a href="03-nether-ember/gui.html">Inventory</a></div>
+</article>
+<article class="card">
+  <div class="rank">04</div>
+  <h3>Emerald Flat</h3>
+  <p>Clean flat design, solid colours, no blur or animation. Readable but unremarkable.</p>
+  <div class="links"><a href="04-emerald-flat/index.html">Main menu</a><a href="04-emerald-flat/hud.html">HUD</a><a href="04-emerald-flat/gui.html">Inventory</a></div>
+</article>
+<article class="card">
+  <div class="rank">05</div>
+  <h3>Vanilla Plus</h3>
+  <p>Closest to stock: grey stone panels with a small amount of modern spacing and hover states.</p>
+  <div class="links"><a href="05-vanilla-plus/index.html">Main menu</a><a href="05-vanilla-plus/hud.html">HUD</a><a href="05-vanilla-plus/gui.html">Inventory</a></div>
+</article>
+<article class="card">
+  <div class="rank">06</div>
+  <h3>Stone Classic</h3>
+  <p>Hard-edged grey boxes, no rounding, minimal hierarchy. Functional, flat, plain.</p>
+  <div class="links"><a href="06-stone-classic/index.html">Main menu</a><a href="06-stone-classic/hud.html">HUD</a><a href="06-stone-classic/gui.html">Inventory</a></div>
+</article>
+<article class="card">
+  <div class="rank">07</div>
+  <h3>Sandstone Basic</h3>
+  <p>Beige low-contrast theme. Text and slots are legible but the palette washes out.</p>
+  <div class="links"><a href="07-sandstone-basic/index.html">Main menu</a><a href="07-sandstone-basic/hud.html">HUD</a><a href="07-sandstone-basic/gui.html">Inventory</a></div>
+</article>
+<article class="card">
+  <div class="rank">08</div>
+  <h3>Grey Box</h3>
+  <p>Greybox mock-up: borders and labels only, no icons, no polish. Layout proof, nothing more.</p>
+  <div class="links"><a href="08-grey-box/index.html">Main menu</a><a href="08-grey-box/hud.html">HUD</a><a href="08-grey-box/gui.html">Inventory</a></div>
+</article>
+<article class="card">
+  <div class="rank">09</div>
+  <h3>Wireframe</h3>
+  <p>Dashed wireframe with slot numbers. Communicates structure, looks unfinished on purpose.</p>
+  <div class="links"><a href="09-wireframe/index.html">Main menu</a><a href="09-wireframe/hud.html">HUD</a><a href="09-wireframe/gui.html">Inventory</a></div>
+</article>
+<article class="card">
+  <div class="rank">10</div>
+  <h3>Plain HTML</h3>
+  <p>Deliberate worst case: no stylesheet at all, browser defaults only. Baseline to compare the rest against.</p>
+  <div class="links"><a href="10-plain-html/index.html">Main menu</a><a href="10-plain-html/hud.html">HUD</a><a href="10-plain-html/gui.html">Inventory</a></div>
+</article>
+</div>
+<footer>Fan-made concept art. All visuals are CSS and inline SVG written from scratch;
+no game files are included. Not affiliated with or endorsed by Mojang or Microsoft.</footer>
+</body></html>
