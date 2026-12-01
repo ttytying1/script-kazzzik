@@ -47,6 +47,7 @@ body{
   text-shadow:0 6px 30px rgba(0,0,0,.6);
 }
 .logo p{margin:8px 0 0;font-size:12px;letter-spacing:.42em;opacity:.65;text-transform:uppercase}
+.splash{display:none}
 .buttons{display:grid;gap:10px;width:min(380px,86vw)}
 .btn{
   appearance:none;font:inherit;font-size:14px;letter-spacing:.12em;text-transform:uppercase;
